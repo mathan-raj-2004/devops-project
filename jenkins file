@@ -1,1 +1,24 @@
 
+pipeline {
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building DevOps Project'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Testing DevOps Project'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying DevOps Project'
+            }
+        }
+    }
+}
